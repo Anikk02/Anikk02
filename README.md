@@ -223,7 +223,8 @@ Engineering backend systems. Solving real-world problems. Building with purpose.
 
 <br />
 
-<img src="https://raw.githubusercontent.com/Anikk02/Anikk02/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D GitHub Contribution Calendar" width="100%" />
+
 
 </div>
 
@@ -233,7 +234,6 @@ Engineering backend systems. Solving real-world problems. Building with purpose.
 
 Open to backend engineering, distributed systems, API security, and applied AI conversations.
 
-🌐 Portfolio • LinkedIn • GitHub • LeetCode
 
 <br />
 
