@@ -20,7 +20,6 @@ Engineering backend systems. Solving real-world problems. Building with purpose.
 </div>
 
 </div>
-
 ## 👨‍💻 About Me
 
 <table width="100%">
