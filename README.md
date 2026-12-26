@@ -18,9 +18,8 @@ Engineering backend systems. Solving real-world problems. Building with purpose.
 [🌐 Visit Portfolio](https://aniketpaswan-portfolio.vercel.app)
 
 </div>
-
-</div>
 ## 👨‍💻 About Me
+</div>
 
 <table width="100%">
   <tr>
